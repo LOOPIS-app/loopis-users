@@ -117,6 +117,7 @@ if (!menu) {
 
     return { left: caret.left, top: caret.top };
   }
+  
 function showMenu(items, x, y) {
   menu.replaceChildren();
 

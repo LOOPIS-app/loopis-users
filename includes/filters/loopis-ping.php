@@ -66,7 +66,7 @@ add_action('wp_enqueue_scripts', function () {
 
 
 function loopis_mention_mail(string $comment_content, int $comment_id, int $sender_id, int $recipient_id){
-    loopis_get_mail_templates();
+    loopis_get_mail();
 
     $sender = get_userdata($sender_id);
     $sender_name = $sender ? $sender->display_name : '';

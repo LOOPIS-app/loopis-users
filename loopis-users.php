@@ -33,5 +33,3 @@ include_once LOOPIS_USERS_DIR . '/includes/filters/loopis-user-avatars.php';
 include_once LOOPIS_USERS_DIR . '/includes/filters/loopis-user-roles.php';
 include_once LOOPIS_USERS_DIR . '/includes/filters/loopis-ping.php';
 
-
-
