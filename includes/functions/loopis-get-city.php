@@ -27,7 +27,8 @@ function loopis_get_city(string $post_code){
 
         if ($row[0]===$post_code){
             fclose($csv_file);
-            return mb_ucfirst(mb_strtolower(trim($row[1]), 'UTF-8'), 'UTF-8');
+            $city = mb_strtolower(trim($row[1]), 'UTF-8');
+            return mb_strtoupper(mb_substr($city, 0, 1), 'UTF-8') . mb_substr($city, 1);
         }
     }
 

@@ -2,13 +2,11 @@
 **Plugin for configuring user management in LOOPIS.app**
 
 ## 💡 Status
-We are replacing third party plugins and adding our custom code.
+Adding more functionality as needed.
+Third party plugins succesfully replaced: WPUM, Comment Mention, User Avatar.
 
-## 📋 Changelog
-See [CHANGELOG.md](CHANGELOG.md)
-
-## 💾 Installation
-Installation & updates are managed by plugin "LOOPIS Config".
+## 🚧 Access
+This plugin always loads.
 
 ## 👤 Contributors
-Hubert Hilborn, Johan Hagvil
+Hubert Hilborn, Johan Hagvil, Copilot
